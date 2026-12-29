@@ -781,12 +781,12 @@ elif page == "Revenue Insights":
 
     r1.metric(
         "Total Monthly Charges",
-        f"${monthly_total:,.2f}"
+        f"₹{monthly_total:,.2f}"
     )
 
     r2.metric(
         "Charges Associated with Churn",
-        f"${churn_charges:,.2f}"
+        f"₹{churn_charges:,.2f}"
     )
 
     r3.metric(
@@ -829,7 +829,7 @@ elif page == "Revenue Insights":
     )
 
     fig.update_layout(
-        yaxis_title="Monthly Charges ($)",
+        yaxis_title="Monthly Charges (₹)",
         xaxis_title="",
         showlegend=False
     )

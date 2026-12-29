@@ -2,6 +2,13 @@
 
 An Exploratory Data Analysis (EDA) project focused on understanding customer churn patterns in the telecommunications industry using Python, data visualization, and an interactive Streamlit dashboard.
 
+## 🚀 Live Dashboard
+
+Explore the interactive Telecom Customer Churn Analysis dashboard:
+
+🔗 **[Open Live Dashboard](https://telecom-customers-churn-analysis-dashboard.streamlit.app/)**
+
+
 ## 📌 Project Overview
 
 Customer churn is a major challenge for telecommunications companies, as losing existing customers can affect business growth and revenue.

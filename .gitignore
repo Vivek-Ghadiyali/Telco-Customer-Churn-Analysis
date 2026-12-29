@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Backup files
+*.bak
+*.swp
+*~
+
+# Python distribution
+build/
+dist/
+*.egg-info/
+
+# Python environments
+.python-version
+
+# Streamlit local configuration
+.streamlit/secrets.toml
+
+.venv/
+.streamlit/secrets.toml
+__pycache__/
+.ipynb_checkpoints/
+~$*
+.env
+.env.*
+!.env.example

@@ -664,7 +664,7 @@ if page == "Overview":
         </div>
         <div class="insight-card">
             <b>Monthly Charges Associated with Churn</b>
-            <p>${churn_charges:,.2f} in monthly charges are associated
+            <p>₹{churn_charges:,.2f} in monthly charges are associated
             with the selected churned customers.</p>
         </div>
         """, unsafe_allow_html=True)
@@ -820,12 +820,17 @@ elif page == "Revenue Insights":
         x="Status",
         y="MonthlyCharges",
         color="Status",
-        text_auto="$.2s",
         color_discrete_map={
             "Churned": CORAL,
             "Retained": TEAL
         },
         title="Monthly Charges Associated with Each Group"
+    )
+
+    fig.update_traces(
+        texttemplate="₹%{y:,.2f}",
+        textposition="outside",
+        hovertemplate="%{x}<br>Monthly Charges: ₹%{y:,.2f}<extra></extra>"
     )
 
     fig.update_layout(
@@ -859,10 +864,15 @@ elif page == "Revenue Insights":
         x="Contract",
         y="MonthlyCharges",
         color="Contract",
-        text_auto="$.2s",
         color_discrete_sequence=[TEAL, BLUE, PURPLE],
         hover_data=["Customers"],
         title="Churn-Associated Monthly Charges by Contract"
+    )
+
+    fig.update_traces(
+        texttemplate="₹%{y:,.2f}",
+        textposition="outside",
+        hovertemplate="%{x}<br>Monthly Charges: ₹%{y:,.2f}<extra></extra>"
     )
 
     fig.update_layout(showlegend=False)
